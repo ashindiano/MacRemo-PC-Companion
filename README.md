@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Resources/AppIcon.png" alt="MacRemo Companion icon" width="128" height="128">
+  <img alt="MacRemo Companion icon" width="128" height="128" src="https://github.com/user-attachments/assets/d9f0ae48-c2e6-4392-9337-930eacc16b75" />
 </p>
 
 <h1 align="center">MacRemo Companion</h1>
@@ -24,19 +24,21 @@ MacRemo Companion is a small menu bar app that runs quietly in the background an
 
 It sits in your menu bar — it doesn't open windows or take over your screen.
 
+  <img  alt="MacRemo Companion's menu bar dropdown showing connection status and options" width="280" src="https://github.com/user-attachments/assets/3965d132-fb36-4595-8502-3231c7814dfd" />
+
 ## Getting the app
 
 1. Grab the latest `MacRemoCompanion-<version>.dmg` from this repository's [Releases](../../releases) page.
 2. Open the DMG and drag **MacRemo Companion** into your Applications folder.
 
-   <img src="Resources/setup-screenshots/dmg-window.png" alt="DMG window showing MacRemoCompanion.app next to the Applications folder shortcut" width="360">
+   <img width="360"  alt="dmg-window" src="https://github.com/user-attachments/assets/7d6eb312-9f05-4a5c-b35c-4069fa395d83" />
 
-3. The first time you open it, macOS will warn you it was downloaded from the internet — this is normal for apps outside the App Store. Click **Open**.
+4. The first time you open it, macOS will warn you it was downloaded from the internet — this is normal for apps outside the App Store. Click **Open**.
 
-   <img src="Resources/setup-screenshots/gatekeeper-prompt.png" alt="macOS Gatekeeper prompt for an app downloaded from the internet" width="320">
-
-4. It'll appear as an icon in your menu bar — it has no Dock icon or main window by design.
-5. Install the **MacRemo** app on your iPhone and connect to this Mac.
+   <img alt="DMG window showing MacRemoCompanion.app next to the Applications folder shortcut" width="360" src="https://github.com/user-attachments/assets/977155a5-e6e5-47b1-a19d-c6d7aa45f446" />
+    
+5. It'll appear as an icon in your menu bar — it has no Dock icon or main window by design.
+6. Install the **MacRemo** app on your iPhone and connect to this Mac.
 
 📱 Get the iOS app: [MacRemo on the App Store](https://apps.apple.com/app/id0000000000) <sub>(link coming soon)</sub>
 
@@ -55,11 +57,11 @@ macOS keeps each of these separate on purpose — Companion only asks for what a
 
 For example, Accessibility and Bluetooth each show their own explicit prompt the first time they're needed:
 
-<img src="Resources/setup-screenshots/accessibility-bluetooth-prompts.png" alt="macOS Accessibility Access and Bluetooth permission prompts for MacRemoCompanion.app" width="600">
+<img  alt="macOS Accessibility Access and Bluetooth permission prompts for MacRemoCompanion.app" width="600" src="https://github.com/user-attachments/assets/210f42bf-a7c6-4916-91ea-f3ddcfb822f3" />
 
 If you dismiss or miss any of these prompts, open the app's menu bar icon → **Setup Help…** for a summary and a direct link into the right Settings pane, or go to **System Settings → Privacy & Security** and add MacRemo Companion under **Local Network**, **Bluetooth**, **Accessibility**, and **Automation** yourself — each shows up as its own toggle:
 
-<img src="Resources/setup-screenshots/accessibility-toggle.png" alt="MacRemoCompanion toggle switched on in System Settings" width="360">
+<img width="360" alt="MacRemoCompanion toggle switched on in System Settings" src="https://github.com/user-attachments/assets/774802f3-c853-40b0-a289-b07b3f501df5" />
 
 Companion never requests more than these four — it doesn't need Full Disk Access, Screen Recording, or anything beyond what's listed above.
 

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MacRemo Companion — menu bar app for your Mac</title>
+  <meta name="description" content="MacRemo Companion runs quietly in your Mac's menu bar and pairs with the MacRemo iPhone app over Wi-Fi or Bluetooth." />
+  <link rel="icon" href="assets/companion-icon.png" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="back-link" href="../index.html">← MacRemo</a>
+
+    <header class="hero">
+      <div class="badge">
+        <img src="assets/companion-icon.png" alt="MacRemo Companion app icon" />
+        <h1>MacRemo Companion</h1>
+      </div>
+      <p class="tagline">Lives in your menu bar. Talks to your iPhone.</p>
+    </header>
+
+    <div class="scene">
+      <div class="mac tilt" aria-hidden="true">
+        <svg viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="macBody" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" style="stop-color:var(--bg-top)" />
+              <stop offset="1" style="stop-color:var(--bg-bot)" />
+            </linearGradient>
+          </defs>
+
+          <rect x="10" y="8" width="180" height="112" rx="14" fill="url(#macBody)" stroke="rgba(255,255,255,0.85)" stroke-width="3" />
+          <line x1="10" y1="27" x2="190" y2="27" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" />
+          <circle class="mac-status" cx="174" cy="17.5" r="3" fill="var(--accent)" />
+
+          <path d="M88 120 L112 120 L120 142 L80 142 Z" fill="url(#macBody)" />
+          <rect x="60" y="142" width="80" height="8" rx="4" fill="url(#macBody)" />
+        </svg>
+      </div>
+    </div>
+
+    <p class="intro">
+      MacRemo Companion runs quietly in your Mac's menu bar (no Dock icon, no main window) and only
+      responds to commands from your paired iPhone on your local network, over Wi-Fi or Bluetooth.
+      It's free and required to use <strong>MacRemo</strong>.
+    </p>
+
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/ashindiano/MacRemo-PC-Companion/releases/download/mac-v1.0/MacRemoCompanion-1.0.dmg">
+        Download for Mac (.dmg)
+      </a>
+    </div>
+    <p class="placeholder-note"><a href="https://github.com/ashindiano/MacRemo-PC-Companion/releases" target="_blank" rel="noopener">Looking for another version? →</a></p>
+
+    <h2 class="section-title">Up and running in 5 steps</h2>
+    <ol class="timeline">
+      <li>
+        <span class="step-num">1</span>
+        <div class="step-body">
+          Open the DMG and drag MacRemo Companion into Applications.
+          <img class="step-shot" src="assets/setup/dmg-window.png" alt="Finder window showing MacRemo Companion.app next to the Applications folder shortcut" />
+        </div>
+      </li>
+      <li>
+        <span class="step-num">2</span>
+        <div class="step-body">
+          Launch it — macOS will warn that it was downloaded from the internet. Click <strong>Open</strong>.
+          <img class="step-shot" src="assets/setup/gatekeeper-prompt.png" alt="macOS Gatekeeper prompt asking to confirm opening MacRemoCompanion.app" />
+        </div>
+      </li>
+      <li>
+        <span class="step-num">3</span>
+        <div class="step-body">
+          Grant Accessibility access (needed to simulate media/volume keys) and allow Bluetooth if you plan to use it.
+          <img class="step-shot" src="assets/setup/accessibility-bluetooth-prompts.png" alt="Accessibility access and Bluetooth permission prompts for MacRemo Companion" />
+        </div>
+      </li>
+      <li>
+        <span class="step-num">4</span>
+        <div class="step-body">
+          If Accessibility isn't granted automatically, enable it for MacRemo Companion in System Settings → Privacy &amp; Security → Accessibility.
+          <img class="step-shot step-shot--small" src="assets/setup/accessibility-toggle.png" alt="MacRemo Companion toggled on in the Accessibility settings list" />
+        </div>
+      </li>
+      <li>
+        <span class="step-num">5</span>
+        <div class="step-body">
+          Open the MacRemo app on your iPhone — it will discover your Mac automatically over Wi-Fi or Bluetooth. The menu bar icon shows connection status.
+          <img class="step-shot step-shot--small" src="assets/setup/menu-bar-dropdown.png" alt="MacRemo Companion menu bar dropdown showing Wi-Fi and Bluetooth connection status" />
+        </div>
+      </li>
+    </ol>
+
+    <footer>
+      <p><a href="../index.html">Back to MacRemo</a></p>
+    </footer>
+  </div>
+  <script src="../assets/tilt.js"></script>
+</body>
+</html>

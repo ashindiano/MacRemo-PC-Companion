@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MacRemo — Remote control for your Mac</title>
+  <meta name="description" content="MacRemo turns your iPhone into a wireless remote for your Mac — media playback, volume, brightness, app switching, sleep, and shutdown." />
+  <link rel="icon" href="assets/macremo-icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="badge">
+        <img src="assets/macremo-icon.png" alt="MacRemo app icon" />
+        <h1>MacRemo</h1>
+      </div>
+      <p class="tagline">Your iPhone. Your Mac. Zero cables.</p>
+    </header>
+
+    <div class="scene">
+      <div class="remote tilt" aria-hidden="true">
+        <svg viewBox="0 0 120 200" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="remoteBody" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" style="stop-color:var(--bg-top)" />
+              <stop offset="1" style="stop-color:var(--bg-bot)" />
+            </linearGradient>
+            <linearGradient id="remoteSilver" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" style="stop-color:var(--silver-a)" />
+              <stop offset="1" style="stop-color:var(--silver-b)" />
+            </linearGradient>
+            <radialGradient id="ledGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0" style="stop-color:var(--accent)" stop-opacity="0.9" />
+              <stop offset="1" style="stop-color:var(--accent)" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <rect x="4" y="4" width="112" height="192" rx="38" fill="url(#remoteBody)" stroke="rgba(255,255,255,0.85)" stroke-width="4" />
+
+          <circle cx="60" cy="34" r="16" fill="url(#ledGlow)" />
+          <circle cx="60" cy="34" r="4.5" fill="var(--accent)" />
+
+          <circle cx="60" cy="92" r="32" fill="url(#remoteSilver)" />
+          <circle cx="60" cy="92" r="13" fill="var(--bg-bot)" />
+          <circle cx="60" cy="66" r="2.4" fill="#7d84a0" />
+          <circle cx="60" cy="118" r="2.4" fill="#7d84a0" />
+          <circle cx="34" cy="92" r="2.4" fill="#7d84a0" />
+          <circle cx="86" cy="92" r="2.4" fill="#7d84a0" />
+
+          <rect x="26" y="140" width="26" height="22" rx="9" fill="url(#remoteSilver)" />
+          <rect x="68" y="140" width="26" height="22" rx="9" fill="url(#remoteSilver)" />
+          <rect x="26" y="168" width="68" height="20" rx="10" fill="url(#remoteSilver)" />
+        </svg>
+      </div>
+
+      <svg class="signal" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path class="wave wave1" d="M12 39.2 A24 24 0 0 1 12 80.8" />
+        <path class="wave wave2" d="M19 27.1 A38 38 0 0 1 19 92.9" />
+        <path class="wave wave3" d="M26 15 A52 52 0 0 1 26 105" />
+      </svg>
+
+      <div class="mac tilt" aria-hidden="true">
+        <svg viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="macBody" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" style="stop-color:var(--bg-top)" />
+              <stop offset="1" style="stop-color:var(--bg-bot)" />
+            </linearGradient>
+          </defs>
+
+          <rect x="10" y="8" width="180" height="112" rx="14" fill="url(#macBody)" stroke="rgba(255,255,255,0.85)" stroke-width="3" />
+          <line x1="10" y1="27" x2="190" y2="27" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" />
+          <circle class="mac-status" cx="174" cy="17.5" r="3" fill="var(--accent)" />
+
+          <path d="M88 120 L112 120 L120 142 L80 142 Z" fill="url(#macBody)" />
+          <rect x="60" y="142" width="80" height="8" rx="4" fill="url(#macBody)" />
+        </svg>
+      </div>
+    </div>
+
+    <ul class="feature-list">
+      <li><span class="dot"></span> Play, pause, skip</li>
+      <li><span class="dot"></span> Volume &amp; mute</li>
+      <li><span class="dot"></span> Brightness up/down</li>
+      <li><span class="dot"></span> App switching &amp; arrows</li>
+      <li><span class="dot"></span> Close the frontmost app</li>
+      <li><span class="dot"></span> Sleep, display off, shutdown</li>
+      <li><span class="dot"></span> Wi-Fi or Bluetooth, your call</li>
+      <li><span class="dot"></span> Instant reconnect, every time</li>
+    </ul>
+
+    <div class="banner tilt">
+      <img class="banner-icon" src="companion/assets/companion-icon.png" alt="" />
+      <p class="banner-text"><strong>Needs MacRemo Companion</strong> — the free menu bar app that runs on your Mac.</p>
+      <a class="banner-link" href="companion/index.html">Get it →</a>
+    </div>
+
+    <div class="actions">
+      <!-- Placeholder: replace with the live App Store link once MacRemo is published -->
+      <a class="btn primary" href="#" aria-disabled="true">Download on the App Store</a>
+    </div>
+    <p class="placeholder-note">App Store link is a placeholder until MacRemo is live.</p>
+
+    <footer>
+      <p><a href="companion/index.html">MacRemo Companion</a></p>
+    </footer>
+  </div>
+  <script src="assets/tilt.js"></script>
+</body>
+</html>

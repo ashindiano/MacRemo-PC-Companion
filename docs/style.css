@@ -59,19 +59,25 @@ body {
   margin-bottom: 1.1rem;
 }
 
-.hero .badge img {
-  width: 34px;
-  height: 34px;
-  border-radius: 9px;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.08);
+.hero .badge-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 14px 2px var(--accent-soft);
+  animation: ledPulse 2.4s ease-in-out infinite;
 }
 
 .hero h1 {
-  font-size: 2.1rem;
-  font-weight: 650;
+  font-size: 2.4rem;
+  font-weight: 750;
   margin: 0;
-  letter-spacing: -0.02em;
-  color: var(--fg);
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, var(--fg) 25%, var(--accent) 115%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 4px 20px var(--accent-soft));
 }
 
 .hero p.tagline {
@@ -195,13 +201,12 @@ body {
   padding: 0.15rem 0;
 }
 
-.feature-list .dot {
+.feature-list .icon {
   flex: none;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 8px var(--accent-soft);
+  width: 18px;
+  height: 18px;
+  color: var(--accent);
+  filter: drop-shadow(0 0 6px var(--accent-soft));
 }
 
 @media (max-width: 480px) {
